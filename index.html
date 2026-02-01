@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional astrology consultation - Get personalized insights and guidance">
+    <title>Astrology Consultation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 2L22.5 17.5L30 10L25 20L38 22.5L25 25L30 30L22.5 22.5L20 38L17.5 22.5L10 30L15 20L2 17.5L15 15L10 10L17.5 17.5L20 2Z" fill="url(#gradient)" stroke="white" stroke-width="1.5"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="20" y1="2" x2="20" y2="38" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#FFD700"/>
+                            <stop offset="1" stop-color="#FFA500"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <h1>Astrology Consultation</h1>
+            </div>
+            <p class="subtitle">Professional Astrology Consultation & Birth Chart Analysis</p>
+        </header>
+
+        <div class="content">
+            <section class="main-section">
+                <!-- Payment Section -->
+                <div class="payment-section">
+                    <h2>Complete Your Payment</h2>
+                    <div class="qr-container">
+                        <div class="qr-wrapper">
+                            <img src="qr.jpeg" alt="Payment QR Code" class="qr-code">
+                        </div>
+                        <p class="payment-instruction"><strong>Scan to Pay</strong><br>Complete your secure payment to activate consultation</p>
+                    </div>
+                </div>
+
+                <!-- Form Section -->
+                <div class="form-section">
+                    <h2>Consultation Form</h2>
+                    <p class="form-description">Please provide accurate details for your personalized birth chart analysis. We'll send your detailed report to your email.</p>
+                    
+                    <form id="consultationForm" action="https://formspree.io/f/mzdvzgaq" method="POST" class="consultation-form">
+                        <div class="form-group">
+                            <label for="transactionId">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18 4H2C0.9 4 0 4.9 0 6V14C0 15.1 0.9 16 2 16H18C19.1 16 20 15.1 20 14V6C20 4.9 19.1 4 18 4ZM18 14H2V6H18V14ZM4 8H10V12H4V8Z" fill="currentColor"/>
+                                </svg>
+                                Transaction ID / Reference Number
+                            </label>
+                            <input type="text" id="transactionId" name="transaction_id" required placeholder="Enter your payment reference number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="name">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10 10C12.7614 10 15 7.76142 15 5C15 2.23858 12.7614 0 10 0C7.23858 0 5 2.23858 5 5C5 7.76142 7.23858 10 10 10Z" fill="currentColor"/>
+                                    <path d="M10 12.5C5 12.5 1.25 15 1.25 18.75V20H18.75V18.75C18.75 15 15 12.5 10 12.5Z" fill="currentColor"/>
+                                </svg>
+                                Full Name
+                            </label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18 4H2C0.9 4 0.01 4.9 0.01 6L0 14C0 15.1 0.9 16 2 16H18C19.1 16 20 15.1 20 14V6C20 4.9 19.1 4 18 4ZM18 8L10 11.5L2 8V6L10 9.5L18 6V8Z" fill="currentColor"/>
+                                </svg>
+                                Email Address
+                            </label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                            <span class="field-hint">We'll send your detailed astrological report to this email</span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dob">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M17 2H15V0H13V2H7V0H5V2H3C1.89 2 1.01 2.9 1.01 4L1 18C1 19.1 1.89 20 3 20H17C18.1 20 19 19.1 19 18V4C19 2.9 18.1 2 17 2ZM17 18H3V8H17V18ZM17 6H3V4H17V6Z" fill="currentColor"/>
+                                    </svg>
+                                    Date of Birth
+                                </label>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="time">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M10 0C4.48 0 0 4.48 0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0ZM10 18C5.59 18 2 14.41 2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18ZM10.5 5H9V11L14.2 14.2L15 12.9L10.5 10.2V5Z" fill="currentColor"/>
+                                    </svg>
+                                    Time of Birth
+                                </label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="place">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10 0C6.13 0 3 3.13 3 7C3 12.25 10 20 10 20C10 20 17 12.25 17 7C17 3.13 13.87 0 10 0ZM10 9.5C8.62 9.5 7.5 8.38 7.5 7C7.5 5.62 8.62 4.5 10 4.5C11.38 4.5 12.5 5.62 12.5 7C12.5 8.38 11.38 9.5 10 9.5Z" fill="currentColor"/>
+                                </svg>
+                                Place of Birth
+                            </label>
+                            <input type="text" id="place" name="place" required placeholder="City, Country">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="question">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10 0C4.48 0 0 4.48 0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0ZM11 17H9V15H11V17ZM13.07 9.25L12.17 10.17C11.45 10.9 11 11.5 11 13H9V12.5C9 11.4 9.45 10.4 10.17 9.67L11.41 8.41C11.78 8.05 12 7.55 12 7C12 5.9 11.1 5 10 5C8.9 5 8 5.9 8 7H6C6 4.79 7.79 3 10 3C12.21 3 14 4.79 14 7C14 7.88 13.64 8.68 13.07 9.25Z" fill="currentColor"/>
+                                </svg>
+                                Your Question
+                            </label>
+                            <textarea id="question" name="question" rows="5" required placeholder="Describe your question or area of concern (career, relationships, health, finances, etc.)"></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span>Submit Consultation</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 0L8.59 1.41L16.17 9H0V11H16.17L8.59 18.59L10 20L20 10L10 0Z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                    </form>
+
+                    <div id="successMessage" class="success-message">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="4"/>
+                        <path d="M17 30L25 38L43 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <h3>Thank You!</h3>
+                        <p>Your consultation request has been submitted successfully. We'll get back to you soon!</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2026 Astrology Consultation. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Form submission handling
+        const form = document.getElementById('consultationForm');
+        const successMessage = document.getElementById('successMessage');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const submitBtn = form.querySelector('.submit-btn');
+            submitBtn.classList.add('loading');
+            submitBtn.innerHTML = '<span>Sending...</span>';
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    form.style.display = 'none';
+                    successMessage.style.display = 'flex';
+                } else {
+                    throw new Error('Form submission failed');
+                }
+            } catch (error) {
+                alert('There was an error submitting your form. Please try again or contact us directly.');
+                submitBtn.classList.remove('loading');
+                submitBtn.innerHTML = '<span>Submit Consultation</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 0L8.59 1.41L16.17 9H0V11H16.17L8.59 18.59L10 20L20 10L10 0Z" fill="currentColor"/></svg>';
+            }
+        });
+
+        // Smooth scroll animation for form inputs
+        const inputs = document.querySelectorAll('input, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.classList.add('focused');
+            });
+            input.addEventListener('blur', function() {
+                if (!this.value) {
+                    this.parentElement.classList.remove('focused');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
